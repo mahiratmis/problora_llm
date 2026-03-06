@@ -1,0 +1,13 @@
+# train
+bash llama_7B_ProbLora.sh 32 64 ./finetuned_result/problora_r32_64_lr1e-4_topk075_rank_hard 0
+
+#eval
+bash llama_7B_ProbLora_eval.sh ./finetuned_result/problora_r32_64_lr1e-4_topk075_rank_hard 0
+
+#disk usage
+ncdu /
+
+#hangi disk nereye bağlı
+lsblk -f 
+
+# /home/mahir/.cache is symlinked to /mnt/ssd2/cache/mahir
